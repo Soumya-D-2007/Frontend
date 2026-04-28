@@ -1,0 +1,20 @@
+.navbar-parent{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: black;
+  padding-left: 30px;
+  padding-right: 30px;
+  color: aliceblue;
+}
+.nav-options{
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  padding-top: 20px;
+}
+
+.wish-list{
+  height: 2px;
+  width: 2px;
+}

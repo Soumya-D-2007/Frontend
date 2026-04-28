@@ -1,0 +1,10 @@
+.footer-main{
+    display: flex;
+    background-color: rgb(159, 185, 185);
+    height: 20vh;
+}
+.about-section{
+    display: flex;
+    flex-direction: column;
+    width: 50vw;
+}

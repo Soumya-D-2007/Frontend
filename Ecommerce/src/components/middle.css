@@ -1,0 +1,31 @@
+.middle-style{
+    height: 80vh;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8O1g0unnGWDA7TH3-XckGcutGRi6k0sZZpA&s);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+.signin{
+    background-color: rgb(192, 80, 196);
+    border-radius: 10px;
+    color: rgb(19, 17, 17);
+    padding: 7px;
+    margin-left: 10px;
+    font-weight: bold;
+    border: none;
+}
+
+.login{
+    background-color: rgb(40, 252, 252);
+    border-radius: 10px;
+    color: rgb(0, 0,  0);
+    padding: 7px;
+    margin-right: 10px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+.buttons{
+   text-align: center;
+}
+
